@@ -66,7 +66,7 @@ The dataset contains 50 employee records with the following fields:
 ---
 
 ##  Dashboard Preview
-(Add screenshot here: dashboard.png)
+( dashboard.png)
 
 ---
 
